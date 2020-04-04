@@ -1,4 +1,4 @@
-The following is a list of codes returned by the C2 Validator when ran via the command line in silent mode.
+The following is a list of codes returned by the C2 Validator when ran via the command line in silent mode as part of a script.
 
 ## Return Codes
 
