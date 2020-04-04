@@ -29,4 +29,4 @@ echo Check failed with error code %ERRORLEVEL%.
 :end
 pause
 ```
-**Note:** The `pause` in the last line is just to keep the window open to see the results. Only error messages will be visible, which can be redirected to a log file as needed using the `>` character followed by a text file name of your choosing. More information on that can be found [here](https://helpdeskgeek.com/how-to/redirect-output-from-command-line-to-text-file/).
+**Note:** The `pause` in the last line is just to keep the window open to see the results. Only error messages will be reported.
