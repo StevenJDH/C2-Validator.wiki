@@ -1,4 +1,3 @@
-# Command Line Error Codes
 The following is a list of error codes returned by the C2 Validator when ran via the command line.
 
 ## Error Codes
